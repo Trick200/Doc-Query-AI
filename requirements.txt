@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+numpy==1.26.4
+PyMuPDF==1.25.3
+SQLAlchemy==2.0.38
+PyMySQL==1.1.1
+openai==1.65.2
